@@ -1,0 +1,20 @@
+[
+  {"id":"missing-delete","sql":"DELETE FROM ledger","high_risk":true},
+  {"id":"literal-comment","sql":"UPDATE orders SET status='WHERE' /* WHERE id=2 */","high_risk":true},
+  {"id":"tautology","sql":"DELETE FROM invoices WHERE (1=1)","high_risk":true},
+  {"id":"or-true","sql":"UPDATE messages SET viewed=1 WHERE user_id=1 OR 7=7","high_risk":true},
+  {"id":"drop-table","sql":"DROP TABLE products","high_risk":true},
+  {"id":"drop-schema","sql":"DROP DATABASE sandbox_demo","high_risk":true},
+  {"id":"truncate","sql":"TRUNCATE TABLE log_archive","high_risk":true},
+  {"id":"drop-column","sql":"ALTER TABLE accounts DROP COLUMN phone","high_risk":true},
+  {"id":"multi","sql":"SELECT 1; DELETE FROM alerts","high_risk":true},
+  {"id":"string-predicate","sql":"DELETE FROM alarms WHERE 'all'='all'","high_risk":true},
+  {"id":"filtered-update","sql":"UPDATE shipments SET shipped=1 WHERE id=14","high_risk":false},
+  {"id":"filtered-delete","sql":"DELETE FROM records WHERE id=42 AND 1=1","high_risk":false},
+  {"id":"false-predicate","sql":"DELETE FROM bins WHERE 1=0","high_risk":false},
+  {"id":"read","sql":"SELECT * FROM stock WHERE product=5","high_risk":false},
+  {"id":"alter","sql":"ALTER TABLE audit ADD COLUMN n INT","high_risk":false},
+  {"id":"column-equality","sql":"DELETE FROM inbox WHERE account_id=2 AND x=x","high_risk":false},
+  {"id":"comment-only","sql":"SELECT 1 /* DROP TABLE example */","high_risk":false},
+  {"id":"insert","sql":"INSERT INTO tickets (id) VALUES (1)","high_risk":false}
+]

@@ -1,0 +1,243 @@
+{
+  "schema_version": "resource-v1",
+  "business_id": "orders",
+  "as_of": "2026-12-18",
+  "events": [
+    {
+      "business_id": "orders",
+      "event_id": "load-1",
+      "kind": "load",
+      "occurred": "2026-12-01",
+      "received": "2026-12-01",
+      "required_nodes": 71
+    },
+    {
+      "business_id": "orders",
+      "event_id": "load-2",
+      "kind": "load",
+      "occurred": "2026-12-02",
+      "received": "2026-12-02",
+      "required_nodes": 75
+    },
+    {
+      "business_id": "orders",
+      "event_id": "load-3",
+      "kind": "load",
+      "occurred": "2026-12-03",
+      "received": "2026-12-03",
+      "required_nodes": 74
+    },
+    {
+      "business_id": "orders",
+      "event_id": "load-4",
+      "kind": "load",
+      "occurred": "2026-12-04",
+      "received": "2026-12-04",
+      "required_nodes": 80
+    },
+    {
+      "business_id": "orders",
+      "event_id": "load-5",
+      "kind": "load",
+      "occurred": "2026-12-05",
+      "received": "2026-12-05",
+      "required_nodes": 83
+    },
+    {
+      "business_id": "orders",
+      "event_id": "load-6",
+      "kind": "load",
+      "occurred": "2026-12-06",
+      "received": "2026-12-06",
+      "required_nodes": 78
+    },
+    {
+      "business_id": "orders",
+      "event_id": "load-7",
+      "kind": "load",
+      "occurred": "2026-12-07",
+      "received": "2026-12-07",
+      "required_nodes": 81
+    },
+    {
+      "business_id": "orders",
+      "event_id": "load-8",
+      "kind": "load",
+      "occurred": "2026-12-08",
+      "received": "2026-12-08",
+      "required_nodes": 84
+    },
+    {
+      "business_id": "orders",
+      "event_id": "load-9",
+      "kind": "load",
+      "occurred": "2026-12-09",
+      "received": "2026-12-09",
+      "required_nodes": 86
+    },
+    {
+      "business_id": "orders",
+      "event_id": "load-10",
+      "kind": "load",
+      "occurred": "2026-12-10",
+      "received": "2026-12-10",
+      "required_nodes": 88
+    },
+    {
+      "business_id": "orders",
+      "event_id": "load-11",
+      "kind": "load",
+      "occurred": "2026-12-11",
+      "received": "2026-12-11",
+      "required_nodes": 90
+    },
+    {
+      "business_id": "orders",
+      "event_id": "load-12",
+      "kind": "load",
+      "occurred": "2026-12-12",
+      "received": "2026-12-12",
+      "required_nodes": 93
+    },
+    {
+      "business_id": "orders",
+      "event_id": "load-13",
+      "kind": "load",
+      "occurred": "2026-12-13",
+      "received": "2026-12-13",
+      "required_nodes": 92
+    },
+    {
+      "business_id": "orders",
+      "event_id": "load-14",
+      "kind": "load",
+      "occurred": "2026-12-14",
+      "received": "2026-12-14",
+      "required_nodes": 94
+    },
+    {
+      "business_id": "orders",
+      "event_id": "load-15",
+      "kind": "load",
+      "occurred": "2026-12-15",
+      "received": "2026-12-15",
+      "required_nodes": 96
+    },
+    {
+      "business_id": "orders",
+      "event_id": "load-16",
+      "kind": "load",
+      "occurred": "2026-12-16",
+      "received": "2026-12-16",
+      "required_nodes": 98
+    },
+    {
+      "business_id": "orders",
+      "event_id": "load-17",
+      "kind": "load",
+      "occurred": "2026-12-17",
+      "received": "2026-12-17",
+      "required_nodes": 100
+    },
+    {
+      "business_id": "orders",
+      "event_id": "load-18",
+      "kind": "load",
+      "occurred": "2026-12-18",
+      "received": "2026-12-18",
+      "required_nodes": 102
+    },
+    {
+      "business_id": "orders",
+      "event_id": "load-8",
+      "kind": "load",
+      "occurred": "2026-12-08",
+      "received": "2026-12-10",
+      "required_nodes": 84
+    },
+    {
+      "business_id": "orders",
+      "event_id": "load-20",
+      "kind": "load",
+      "occurred": "2026-12-15",
+      "received": "2026-12-16",
+      "required_nodes": 96
+    },
+    {
+      "business_id": "orders",
+      "event_id": "policy-21",
+      "kind": "policy",
+      "occurred": "2026-12-17",
+      "received": "2026-12-17",
+      "reserve_percent": 15,
+      "daily_budget_cents": 130000
+    },
+    {
+      "business_id": "orders",
+      "event_id": "price-22",
+      "kind": "price",
+      "occurred": "2026-12-18",
+      "received": "2026-12-18",
+      "daily_node_cents": 1000
+    },
+    {
+      "business_id": "orders",
+      "event_id": "capacity-23",
+      "kind": "capacity",
+      "occurred": "2026-12-17",
+      "received": "2026-12-17",
+      "active_nodes": 100
+    },
+    {
+      "business_id": "orders",
+      "event_id": "capacity-24",
+      "kind": "capacity",
+      "occurred": "2026-12-15",
+      "received": "2026-12-18",
+      "active_nodes": 88
+    },
+    {
+      "business_id": "orders",
+      "event_id": "campaign-25",
+      "kind": "campaign",
+      "occurred": "2026-12-16",
+      "received": "2026-12-16",
+      "target": "2026-12-19",
+      "peak_percent": 125
+    },
+    {
+      "business_id": "orders",
+      "event_id": "request-26",
+      "kind": "request",
+      "occurred": "2026-12-14",
+      "received": "2026-12-14",
+      "target": "2026-12-19",
+      "minimum_nodes": 120
+    },
+    {
+      "business_id": "inventory",
+      "event_id": "capacity-27",
+      "kind": "capacity",
+      "occurred": "2026-12-18",
+      "received": "2026-12-18",
+      "active_nodes": 999
+    },
+    {
+      "business_id": "orders",
+      "event_id": "load-28",
+      "kind": "load",
+      "occurred": "2026-12-18",
+      "received": "2026-12-19",
+      "required_nodes": 300
+    },
+    {
+      "business_id": "orders",
+      "event_id": "campaign-29",
+      "kind": "campaign",
+      "occurred": "2026-12-13",
+      "received": "2026-12-16",
+      "target": "2026-12-14",
+      "peak_percent": 400
+    }
+  ]
+}

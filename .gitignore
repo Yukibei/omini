@@ -1,0 +1,17 @@
+logs/
+**/.venv/
+**/__pycache__/
+**/*.pyc
+**/target/
+**/bin/
+**/.idea/
+.env
+.env.*
+.omx/
+.playwright-mcp/
+.spec-workflow/
+progress.txt
+AGENTS.md
+discuss/
+docs/课程/
+docs/PRD.md
