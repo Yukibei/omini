@@ -34,15 +34,15 @@
 
 ```mermaid
 flowchart LR
-    U[本地使用者] --> UI[工作台\nJava 同源静态页面]
-    UI --> API[Java / Spring Boot\n工单、运行、人工意见]
-    API --> DB[(PostgreSQL\n业务记录与 Agent 检查点)]
-    API --> PY[Python / FastAPI\nSQL Agent 与资源计算]
-    PY --> PARSER[Go CLI\nTiDB Parser]
-    PY -. 可选 .-> LLM[OpenAI-compatible 模型服务]
+    U["本地使用者"] --> UI["工作台<br/>Java 同源静态页面"]
+    UI --> API["Java / Spring Boot<br/>工单、运行、人工意见"]
+    API --> DB[("PostgreSQL<br/>业务记录与 Agent 检查点")]
+    API --> PY["Python / FastAPI<br/>SQL Agent 与资源计算"]
+    PY --> PARSER["Go CLI<br/>TiDB Parser"]
+    PY -. "可选" .-> LLM["OpenAI-compatible 模型服务"]
     PY --> DB
-    EV[资源事件 / 负载样本] --> PY
-    PY --> OUT[结构化评审报告 / 预测与回测]
+    EV["资源事件与负载样本"] --> PY
+    PY --> OUT["评审报告、预测与回测"]
     OUT --> API
 ```
 
